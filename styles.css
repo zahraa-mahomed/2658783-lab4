@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f6f7fb;
+    color: #222;
+}
+
+header {
+    background: #111827;
+    color: white;
+    padding: 18px 16px;
+    text-align: center;
+}
+
+main {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px 32px;
+}
+
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+#country-input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#search-btn {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#search-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Loading Spinner (.spinner) — animation REQUIRED */
+.spinner {
+    width: 44px;
+    height: 44px;
+    margin: 18px auto;
+    border: 6px solid #cbd5e1;
+    border-top: 6px solid #2563eb;
+    border-radius: 50%;
+    animation: spin 1s linear infinite; 
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Country Card (.country-card) — visible styling REQUIRED */
+.country-card {
+    background: white;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    margin-bottom: 18px;
+    min-height: 40px;
+}
+
+.country-card img {
+    width: 160px;
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-top: 10px;
+}
+
+/* Border Grid (.border-grid) — grid or flex REQUIRED */
+.border-grid {
+    display: grid; /* or display: flex */
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+.border-card {
+    background: white;
+    padding: 12px;
+    border-radius: 14px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.border-card img {
+    width: 46px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Error Styling (.error) — distinct styling REQUIRED */
+.error {
+    margin-top: 14px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #fee2e2;
+    color: #b91c1c; /* error color */
+    font-weight: 600;
+}
+
+/* Hidden State REQUIRED */
+.hidden {
+    display: none;
+}
